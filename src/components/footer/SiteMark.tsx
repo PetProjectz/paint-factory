@@ -11,8 +11,8 @@ interface SiteMarkProps {
 export default function SiteMark({ linkToHome = false }: SiteMarkProps) {
   const logo = (
     <Image
-      src="/logo.jpg"
-      alt="Goldlac Paints - Premium Quality Paints and Coatings Logo"
+      src="/logo.png"
+      alt="PAINTFACTORY.LK - Next-Gen Paints and Solutions Logo"
       width={120}
       height={60}
       style={{
@@ -34,7 +34,7 @@ export default function SiteMark({ linkToHome = false }: SiteMarkProps) {
         <Box
           component={NextLink}
           href="/"
-          aria-label="Goldlac Paints Home"
+          aria-label="PAINTFACTORY.LK Home"
           sx={{
             display: 'flex',
             alignItems: 'center',

@@ -12,6 +12,7 @@ import LocationOnRoundedIcon from '@mui/icons-material/LocationOnRounded';
 import CalendarTodayRoundedIcon from '@mui/icons-material/CalendarTodayRounded';
 import AutoFixHighRoundedIcon from '@mui/icons-material/AutoFixHighRounded';
 import VerifiedRoundedIcon from '@mui/icons-material/VerifiedRounded';
+import StorefrontRoundedIcon from '@mui/icons-material/StorefrontRounded';
 
 export default function About() {
   const theme = useTheme();
@@ -64,7 +65,7 @@ export default function About() {
                 color: 'primary.dark',
               }}
             >
-              Goldlac Paints
+              PAINTFACTORY.LK
             </Typography>
           </Typography>
 
@@ -78,6 +79,37 @@ export default function About() {
           >
             Excellence of New Generation
           </Typography>
+
+          <Box
+            sx={{
+              mt: 2,
+              p: 4,
+              borderRadius: 2,
+              bgcolor: 'background.paper',
+              border: '1px solid',
+              borderColor: 'divider',
+              boxShadow: 4,
+              maxWidth: '800px',
+              width: '100%',
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'center',
+              gap: 2,
+            }}
+          >
+            <StorefrontRoundedIcon sx={{ fontSize: 48, color: 'primary.main', opacity: 0.8 }} />
+            <Typography
+              variant="body1"
+              sx={{
+                color: 'text.secondary',
+                lineHeight: 1.8,
+                fontSize: '1.1rem',
+                textAlign: 'center',
+              }}
+            >
+              PAINTFACTORY.LK is the marketing and distribution arm of Goldlac Paints.
+            </Typography>
+          </Box>
 
           <Box
             sx={{
@@ -179,7 +211,7 @@ export default function About() {
                 fontSize: '1.1rem',
               }}
             >
-              At Goldlac Paints, we are committed to delivering premium quality paints that combine
+              At PAINTFACTORY.LK, we are committed to delivering premium quality paints that combine
               superior durability, advanced formulations, and professional finish. As a new generation
               Sri Lankan company, we blend traditional craftsmanship with modern technology to create
               products that stand the test of time. Our mission is to provide exceptional value while

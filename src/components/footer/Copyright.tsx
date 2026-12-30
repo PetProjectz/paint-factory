@@ -8,7 +8,7 @@ export default function Copyright() {
     <Typography variant="body2" sx={{ color: 'text.secondary', mt: 1 }}>
       {'Copyright © '}
       <Link color="text.secondary" href="https://paintfactory.lk/">
-        Goldlac Paints
+        PAINTFACTORY.LK
       </Link>
       &nbsp;
       {new Date().getFullYear()}

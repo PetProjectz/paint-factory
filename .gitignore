@@ -37,3 +37,6 @@ yarn-error.log*
 
 # cursor
 .cursor
+
+# superpowers brainstorming mockups
+.superpowers/
