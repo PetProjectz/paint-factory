@@ -67,6 +67,9 @@ export default function NavBar() {
             <Button variant="text" color="info" size="small" component={NextLink} href="/products">
               Products
             </Button>
+            <Button variant="text" color="info" size="small" component={NextLink} href="/colors">
+              Colours
+            </Button>
             <Button variant="text" color="info" size="small" component={NextLink} href="/contact">
               Contact Us
             </Button>
@@ -102,6 +105,7 @@ export default function NavBar() {
                 <MenuItem component={NextLink} href="/" onClick={toggleDrawer(false)}>Home</MenuItem>
                 <MenuItem component={NextLink} href="/about" onClick={toggleDrawer(false)}>About Us</MenuItem>
                 <MenuItem component={NextLink} href="/products" onClick={toggleDrawer(false)}>Products</MenuItem>
+                <MenuItem component={NextLink} href="/colors" onClick={toggleDrawer(false)}>Colours</MenuItem>
                 <MenuItem component={NextLink} href="/contact" onClick={toggleDrawer(false)}>Contact Us</MenuItem>
               </Box>
             </Drawer>
